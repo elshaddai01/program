@@ -4,4 +4,6 @@
 #### Program4 
 ##### Program5
 ###### Program6
-my first GitHub repo, test project  enjoy programming
+
+here is my first repo for my test project  
+it combines git commands
