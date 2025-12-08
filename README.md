@@ -7,3 +7,10 @@
 
 >here is my first **repo** for my *test* project  
 >>it ***combines*** git commands
+### Unordered List
+- Item 1
+  - Item 1.1
+
+### Ordered List
+1.Item 1
+2. Item 2
