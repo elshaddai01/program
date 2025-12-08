@@ -5,5 +5,5 @@
 ##### Program5
 ###### Program6
 
-here is my first **repo** for my *test* project  
-it ***combines*** git commands
+>here is my first **repo** for my *test* project  
+>>it ***combines*** git commands
